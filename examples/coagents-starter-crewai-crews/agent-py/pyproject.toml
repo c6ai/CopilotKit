@@ -18,7 +18,7 @@ python = ">=3.10,<3.13"
 openai = "^1.51.0"
 copilotkit = "0.1.46"
 uvicorn = "^0.31.0"
-python-dotenv = "^1.0.1"
+python-dotenv = "^1.2.2"
 crewai = {extras = ["tools"], version = "^0.102.0"}
 
 [tool.poetry.scripts]
